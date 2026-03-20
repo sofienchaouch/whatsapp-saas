@@ -1,0 +1,20 @@
+{
+  "name": "@whatsapp-saas/db",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "scripts": {
+    "push": "drizzle-kit push:pg",
+    "migrate": "drizzle-kit migrate",
+    "generate": "drizzle-kit generate:pg",
+    "studio": "drizzle-kit studio"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.30.0",
+    "postgres": "^3.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0",
+    "drizzle-kit": "^0.20.0"
+  }
+}
